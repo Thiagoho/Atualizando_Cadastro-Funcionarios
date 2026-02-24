@@ -1,0 +1,58 @@
+2026-02-22 18:14:24,510 [Worker-11: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-02-22 18:33:30,787 [Worker-11: Updating Maven Dependencies] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.Cadastro_Funcionario:CadastroFuncionario:0.0.1-SNAPSHOT @ C:\Users\Thiago Sales\Downloads\CadastroFuncionario\pom.xml.
+2026-02-22 18:33:31,731 [Worker-8: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.Cadastro_Funcionario:CadastroFuncionario:0.0.1-SNAPSHOT @ C:\Users\Thiago Sales\Downloads\CadastroFuncionario\pom.xml.
+2026-02-22 18:33:33,822 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:33:33,845 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:33:33,852 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:33:35,970 [Worker-0: Updating Maven Dependencies] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.Cadastro_Funcionario:CadastroFuncionario:0.0.1-SNAPSHOT @ C:\Users\Thiago Sales\Downloads\CadastroFuncionario\pom.xml.
+2026-02-22 18:33:36,104 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:33:36,132 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:33:36,139 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:37:12,698 [Start Help Server] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 23.0.1+11-39
+2026-02-22 18:37:12,765 [Start Help Server] INFO  o.e.j.server.handler.ContextHandler - Started oeje8n.ContextHandler$CoreContextHandler@34354980{/help,/help,b=null,a=AVAILABLE,h=oeje8n.ContextHandler$CoreContextHandler$CoreToNestedHandler@2d6a294d{STARTED}}
+2026-02-22 18:37:12,765 [Start Help Server] INFO  o.e.j.s.DefaultSessionIdManager - Session workerName=node0
+2026-02-22 18:37:12,785 [Start Help Server] INFO  o.e.jetty.server.AbstractConnector - Started ServerConnector@33e0a0e8{HTTP/1.1, (http/1.1)}{127.0.0.1:15282}
+2026-02-22 18:37:12,789 [Start Help Server] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@5f0c2f42{STARTING}[12.0.12,sto=0] @1389232ms
+2026-02-22 18:45:25,305 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:45:25,319 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:45:25,362 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:47:36,251 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:47:36,258 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:47:36,263 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:48:47,920 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:48:47,926 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:48:47,930 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:54:17,493 [Worker-19: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.Cadastro_Funcionario:CadastroFuncionario:0.0.1-SNAPSHOT @ C:\Users\Thiago Sales\Downloads\CadastroFuncionario\pom.xml.
+2026-02-22 18:54:18,805 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:54:18,806 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:54:18,812 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:54:20,209 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:54:20,233 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:54:20,237 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:56:19,369 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:56:19,384 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:56:19,391 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 18:57:04,490 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 18:57:04,500 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 18:57:04,507 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 19:00:16,197 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 19:00:16,230 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 19:00:16,234 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 19:02:53,511 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 19:02:53,525 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 19:02:53,529 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 19:06:10,893 [Worker-1: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.Cadastro_Funcionario:CadastroFuncionario:0.0.1-SNAPSHOT @ C:\Users\Thiago Sales\Downloads\CadastroFuncionario\pom.xml.
+2026-02-22 19:06:12,167 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 19:06:12,168 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 19:06:12,173 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 19:12:30,413 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 19:12:30,435 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 19:12:30,439 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 19:13:46,771 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-22 19:13:46,783 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-22 19:13:46,789 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Thiago Sales\Downloads\CadastroFuncionario\src\test\resources
+2026-02-22 19:46:15,441 [Stop Help Server] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@5f0c2f42{STOPPING}[12.0.12,sto=0]
+2026-02-22 19:46:15,446 [Stop Help Server] INFO  o.e.jetty.server.AbstractConnector - Stopped ServerConnector@33e0a0e8{HTTP/1.1, (http/1.1)}{127.0.0.1:0}
+2026-02-24 08:15:39,236 [Worker-12: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-02-24 09:17:18,351 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-02-24 09:27:00,086 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.

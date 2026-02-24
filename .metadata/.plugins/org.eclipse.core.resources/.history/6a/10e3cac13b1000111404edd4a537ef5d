@@ -1,0 +1,30 @@
+package com.Cadastro_Funcionario.controller;
+
+import java.util.List;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+
+import com.Cadastro_Funcionario.dto.ClienteDto;
+import com.Cadastro_Funcionario.service.ClienteService;
+
+public class ClienteController {
+	private final ClienteService service;
+	
+	public ClienteController(ClienteService service) {
+		this.service = service;
+		
+	}
+	
+	@GetMapping
+	public List<ClienteDto> listar() {
+		return service.listarTodos();
+		
+	}
+	
+	@PostMapping
+	public ClienteDto criar(@RequestBody ClienteDto dto) {
+		return service.criar(dto);
+	}
+}

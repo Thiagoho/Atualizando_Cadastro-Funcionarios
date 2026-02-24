@@ -1,0 +1,18 @@
+{
+    "telemetry.machineId": "165047ae4c6e538757def3022789e48500f2096a0c9120d4e08f03f106ded120",
+    "openedPathsList": {
+        "workspaces3": [
+            {
+                "id": "217f16130b63e5f3e5b29b9cad73c82f",
+                "configURIPath": "file:///c%3A/eclipse/CadastroFuncionario/.metadata/codemix.code-workspace"
+            },
+            {
+                "id": "d9218e81b8f70b52950ae94eaf1a25ba",
+                "configURIPath": "file:///c%3A/temp/ws-eclipse/CadastroFuncionario/.metadata/codemix.code-workspace"
+            }
+        ],
+        "files2": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#221a0f"
+}
